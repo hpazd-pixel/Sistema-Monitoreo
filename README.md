@@ -232,3 +232,9 @@ cd frontend
 npm install
 npm run dev    # Inicia servidor Next.js en puerto 3000
 ```
+# Levantar todo con Docker
+docker compose up --build
+
+# O desarrollo local
+cd backend && npm install && npm run dev
+cd frontend && npm install && npm run dev
